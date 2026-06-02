@@ -1,0 +1,8 @@
+{
+  "<PAD>": 0,
+  "<UNK>": 1,
+  "openat": 2,
+  "read": 3,
+  "close": 4,
+  "write": 5
+}

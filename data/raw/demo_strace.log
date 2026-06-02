@@ -1,0 +1,7 @@
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+read(3, "...", 832) = 832
+close(3) = 0
+12345 write(1, "hello\n", 6) = 6 <0.000021>
+openat(AT_FDCWD, "/tmp/test.txt", O_RDONLY) = 4
+read(4, "abc", 3) = 3
+close(4) = 0

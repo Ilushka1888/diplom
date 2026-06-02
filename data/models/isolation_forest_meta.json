@@ -1,0 +1,9 @@
+{
+  "model_type": "IsolationForest",
+  "vocab_size": 6,
+  "window_size": 4,
+  "num_train_samples": 4,
+  "num_anomaly_samples_in_dataset": 0,
+  "threshold": 0.04778559447711472,
+  "threshold_rule": "5th percentile of decision_function on normal training samples"
+}

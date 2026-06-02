@@ -1,0 +1,7 @@
+{"timestamp": null, "pid": null, "syscall": "openat", "args_raw": "AT_FDCWD, \"/etc/ld.so.cache\", O_RDONLY|O_CLOEXEC", "return_code": "3", "duration_us": null, "raw_line": "openat(AT_FDCWD, \"/etc/ld.so.cache\", O_RDONLY|O_CLOEXEC) = 3"}
+{"timestamp": null, "pid": null, "syscall": "read", "args_raw": "3, \"...\", 832", "return_code": "832", "duration_us": null, "raw_line": "read(3, \"...\", 832) = 832"}
+{"timestamp": null, "pid": null, "syscall": "close", "args_raw": "3", "return_code": "0", "duration_us": null, "raw_line": "close(3) = 0"}
+{"timestamp": null, "pid": 12345, "syscall": "write", "args_raw": "1, \"hello\\n\", 6", "return_code": "6", "duration_us": 21.0, "raw_line": "12345 write(1, \"hello\\n\", 6) = 6 <0.000021>"}
+{"timestamp": null, "pid": null, "syscall": "openat", "args_raw": "AT_FDCWD, \"/tmp/test.txt\", O_RDONLY", "return_code": "4", "duration_us": null, "raw_line": "openat(AT_FDCWD, \"/tmp/test.txt\", O_RDONLY) = 4"}
+{"timestamp": null, "pid": null, "syscall": "read", "args_raw": "4, \"abc\", 3", "return_code": "3", "duration_us": null, "raw_line": "read(4, \"abc\", 3) = 3"}
+{"timestamp": null, "pid": null, "syscall": "close", "args_raw": "4", "return_code": "0", "duration_us": null, "raw_line": "close(4) = 0"}
